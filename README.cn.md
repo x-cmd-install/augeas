@@ -48,7 +48,7 @@ x install augeas
 
 ## 流行度
 
-- **Star**: 538 · **Fork**: 213 · **开放 issue**: 380 · **贡献者**: 194
+- **Star**: 538 · **Fork**: 214 · **开放 issue**: 380 · **贡献者**: 194
 
 ## 累计统计
 
@@ -58,12 +58,12 @@ x install augeas
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-02 | 0 | 8 | 5 | 0 | 1 | 23 |
-| last60d | 2026-10-03 | 0 | 12 | 5 | 0 | 1 | 27 |
-| 90d | 2026-09-03 | 1 | 19 | 5 | 0 | 1 | 58 |
-| last180d | 2026-06-05 | 1 | 27 | 9 | 0 | 1 | 61 |
-| 360d | 2025-12-07 | 1 | 31 | 10 | 2 | 4 | 67 |
-| last720d | 2024-12-12 | 1 | 39 | 11 | 10 | 6 | 70 |
+| 30d | 2026-11-03 | 0 | 8 | 5 | 0 | 1 | 23 |
+| last60d | 2026-10-04 | 0 | 12 | 5 | 0 | 1 | 27 |
+| 90d | 2026-09-04 | 1 | 19 | 5 | 0 | 1 | 58 |
+| last180d | 2026-06-06 | 1 | 27 | 9 | 0 | 1 | 61 |
+| 360d | 2025-12-08 | 1 | 31 | 10 | 2 | 4 | 67 |
+| last720d | 2024-12-13 | 1 | 39 | 11 | 10 | 6 | 70 |
 
 ## Release 资产
 
@@ -71,25 +71,6 @@ x install augeas
 |------|-----:|----------|
 | [augeas-1.15.0.tar.gz](https://github.com/hercules-team/augeas/releases/download/release-1.15.0/augeas-1.15.0.tar.gz) | 2.5 MiB | `native/unknown` |
 | [augeas-1.15.0.tar.gz.sig](https://github.com/hercules-team/augeas/releases/download/release-1.15.0/augeas-1.15.0.tar.gz.sig) | 119 B | `other` |
-
-## 发行版状态
-
-在 [repology.org](https://repology.org/project/augeas) 上共有 **206** 个发行版报告此项目。**33** 个 ✅ 已是最新上游版本，**160** 个 ⚠️ 使用旧版本。
-
-| 发行版 | 版本 | 状态 |
-|--------|------|------|
-| Debian unstable | `1.15.0` | ✅ latest |
-| Debian 14 | `1.15.0` | ✅ latest |
-| Debian 13 | `1.14.1` | ⚠️ outdated |
-| Ubuntu 26.04 LTS | `1.14.1` | ⚠️ outdated |
-| Ubuntu 24.04 LTS | `1.14.1` | ⚠️ outdated |
-| Arch | `1.15.0` | ✅ latest |
-| Homebrew | `1.15.0` | ✅ latest |
-| Fedora rawhide | `1.15.0` | ✅ latest |
-| Nix unstable | `1.15.0` | ✅ latest |
-| Void | `1.12.0` | ⚠️ outdated |
-| Alpine edge | `1.15.0` | ✅ latest |
-| openSUSE Tumbleweed | `1.14.1` | ⚠️ outdated |
 
 ## 改进这些数据
 
@@ -100,4 +81,4 @@ augeas 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) �
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261202.yml` · 2026-12-02T20:23:56Z._
+_数据快照: `data/card/261203.yml` · 2026-12-03T23:59:37Z._
