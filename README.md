@@ -52,18 +52,18 @@ Lowest-scoring checks:
 
 ## Totals (cumulative)
 
-- **Releases**: 13 · **Merged PRs**: 305 · **Open PRs**: 16 · **Closed issues**: 225 · **Open issues**: 155 · **Commits**: 3181
+- **Releases**: 13 · **Merged PRs**: 305 · **Open PRs**: 17 · **Closed issues**: 225 · **Open issues**: 155 · **Commits**: 3181
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-06 | 0 | 8 | 5 | 0 | 1 | 23 |
-| last60d | 2026-10-07 | 0 | 12 | 5 | 0 | 1 | 26 |
-| 90d | 2026-09-07 | 1 | 19 | 5 | 0 | 1 | 57 |
-| last180d | 2026-06-09 | 1 | 26 | 9 | 0 | 1 | 59 |
-| 360d | 2025-12-11 | 1 | 31 | 10 | 2 | 4 | 67 |
-| last720d | 2024-12-16 | 1 | 39 | 11 | 10 | 6 | 70 |
+| 30d | 2026-11-07 | 0 | 8 | 6 | 0 | 1 | 23 |
+| last60d | 2026-10-08 | 0 | 12 | 6 | 0 | 1 | 26 |
+| 90d | 2026-09-08 | 1 | 19 | 6 | 0 | 1 | 57 |
+| last180d | 2026-06-10 | 1 | 26 | 10 | 0 | 1 | 59 |
+| 360d | 2025-12-12 | 1 | 31 | 11 | 2 | 4 | 67 |
+| last720d | 2024-12-17 | 1 | 39 | 12 | 10 | 6 | 70 |
 
 ## Release assets
 
@@ -81,4 +81,4 @@ Install metadata for augeas lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261206.yml` · 2026-12-06T06:04:40Z._
+_Snapshot: `data/card/261207.yml` · 2026-12-07T06:33:25Z._
