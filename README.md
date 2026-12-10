@@ -38,7 +38,7 @@ Total: **33,725** lines of code across **140** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 539 · **Forks**: 214 · **Open issues**: 380 · **Contributors**: 194
+- **Stars**: 538 · **Forks**: 214 · **Open issues**: 380 · **Contributors**: 194
 
 ## Totals (cumulative)
 
@@ -48,12 +48,12 @@ Total: **33,725** lines of code across **140** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-09 | 0 | 8 | 6 | 0 | 1 | 23 |
-| last60d | 2026-10-10 | 0 | 12 | 6 | 0 | 1 | 26 |
-| 90d | 2026-09-10 | 1 | 18 | 6 | 0 | 1 | 57 |
-| last180d | 2026-06-12 | 1 | 25 | 10 | 0 | 1 | 59 |
-| 360d | 2025-12-14 | 1 | 31 | 11 | 2 | 4 | 67 |
-| last720d | 2024-12-19 | 1 | 39 | 12 | 10 | 6 | 70 |
+| 30d | 2026-11-10 | 0 | 8 | 6 | 0 | 1 | 23 |
+| last60d | 2026-10-11 | 0 | 12 | 6 | 0 | 1 | 26 |
+| 90d | 2026-09-11 | 1 | 18 | 6 | 0 | 1 | 57 |
+| last180d | 2026-06-13 | 1 | 25 | 10 | 0 | 1 | 59 |
+| 360d | 2025-12-15 | 1 | 31 | 11 | 2 | 4 | 67 |
+| last720d | 2024-12-20 | 1 | 39 | 12 | 10 | 6 | 70 |
 
 ## Release assets
 
@@ -61,6 +61,25 @@ Total: **33,725** lines of code across **140** files in the top 5 languages.
 |-------|-----:|--------|
 | [augeas-1.15.0.tar.gz](https://github.com/hercules-team/augeas/releases/download/release-1.15.0/augeas-1.15.0.tar.gz) | 2.5 MiB | `native/unknown` |
 | [augeas-1.15.0.tar.gz.sig](https://github.com/hercules-team/augeas/releases/download/release-1.15.0/augeas-1.15.0.tar.gz.sig) | 119 B | `other` |
+
+## Distribution status
+
+Reported by **211** distros on [repology.org](https://repology.org/project/augeas). **39** are ✅ on the latest upstream release, **159** are ⚠️ on an older version.
+
+| Distro | Version | Status |
+|--------|---------|--------|
+| Debian unstable | `1.15.0` | ✅ latest |
+| Debian 14 | `1.15.0` | ✅ latest |
+| Debian 13 | `1.14.1` | ⚠️ outdated |
+| Ubuntu 26.04 LTS | `1.14.1` | ⚠️ outdated |
+| Ubuntu 24.04 LTS | `1.14.1` | ⚠️ outdated |
+| Arch | `1.15.0` | ✅ latest |
+| Homebrew | `1.15.0` | ✅ latest |
+| Fedora rawhide | `1.15.0` | ✅ latest |
+| Nix unstable | `1.15.0` | ✅ latest |
+| Void | `1.12.0` | ⚠️ outdated |
+| Alpine edge | `1.15.0` | ✅ latest |
+| openSUSE Tumbleweed | `1.14.1` | ⚠️ outdated |
 
 ## Improve this data
 
@@ -71,4 +90,4 @@ Install metadata for augeas lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261209.yml` · 2026-12-09T10:01:07Z._
+_Snapshot: `data/card/261210.yml` · 2026-12-10T13:17:29Z._
