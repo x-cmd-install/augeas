@@ -38,7 +38,7 @@ Total: **33,725** lines of code across **140** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 538 · **Forks**: 214 · **Open issues**: 380 · **Contributors**: 194
+- **Stars**: 539 · **Forks**: 214 · **Open issues**: 380 · **Contributors**: 194
 
 ## Totals (cumulative)
 
@@ -48,12 +48,12 @@ Total: **33,725** lines of code across **140** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-11 | 0 | 8 | 6 | 0 | 1 | 23 |
-| last60d | 2026-10-12 | 0 | 12 | 6 | 0 | 1 | 26 |
-| 90d | 2026-09-12 | 1 | 18 | 6 | 0 | 1 | 57 |
-| last180d | 2026-06-14 | 1 | 25 | 10 | 0 | 1 | 59 |
-| 360d | 2025-12-16 | 1 | 31 | 11 | 2 | 4 | 67 |
-| last720d | 2024-12-21 | 1 | 39 | 12 | 10 | 6 | 70 |
+| 30d | 2026-11-12 | 0 | 8 | 6 | 0 | 1 | 23 |
+| last60d | 2026-10-13 | 0 | 11 | 6 | 0 | 1 | 26 |
+| 90d | 2026-09-13 | 1 | 18 | 6 | 0 | 1 | 57 |
+| last180d | 2026-06-15 | 1 | 24 | 10 | 0 | 1 | 59 |
+| 360d | 2025-12-17 | 1 | 31 | 11 | 2 | 4 | 67 |
+| last720d | 2024-12-22 | 1 | 39 | 12 | 10 | 6 | 70 |
 
 ## Release assets
 
@@ -71,4 +71,4 @@ Install metadata for augeas lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261211.yml` · 2026-12-11T13:54:47Z._
+_Snapshot: `data/card/261212.yml` · 2026-12-12T13:53:06Z._
